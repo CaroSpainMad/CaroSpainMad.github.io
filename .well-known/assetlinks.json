@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.carospainmad.paella",
+    "sha256_cert_fingerprints": ["7B:61:F4:7E:71:A0:23:41:BD:5C:8B:02:99:42:37:AD:E5:CB:47:C8:30:7C:1F:14:5B:E9:80:DC:B2:14:48:F6"]
+  }
+}]
